@@ -1,0 +1,5 @@
+{
+  "name": "Cria PromptLab",
+  "description": "An agent designed to analyze any image and generate an extremely detailed and accurate prompt, ideal for recreation, variations, artistic direction, and professional AI workflows.",
+  "requestFramePermissions": []
+}
